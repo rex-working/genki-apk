@@ -11,13 +11,15 @@ Developed by **Hustler Iteration**.
 
 ## Download Genki
 
-[![Download APK](https://img.shields.io/badge/Download-Android_APK-2563EB?style=for-the-badge&logo=android&logoColor=white)](https://github.com/rex-working/genki-apk/releases/latest)
+[![Download APK](https://img.shields.io/badge/Download-Android_APK-2563EB?style=for-the-badge&logo=android&logoColor=white)](https://github.com/rex-working/genki-apk/releases/latest/download/Genki.apk)
+
+**Latest Version:** v1.1.2
 
 ## Available Versions
 
 | Version | Status | Download |
 |---|---|---|
-| v1.1.2 | Latest Release | [Download](https://github.com/rex-working/genki-apk/releases/tag/v1.1.2) |
+| v1.1.2 | Latest Release | [Download APK](https://github.com/rex-working/genki-apk/releases/tag/v1.1.2) |
 | v1.0.1 | Previous Release | [Download](https://github.com/rex-working/genki-apk/releases/tag/v1.0.1) |
 | v1.0.0 | Initial Release | [Download](https://github.com/rex-working/genki-apk/releases/tag/v1.0.0) |
 
@@ -59,10 +61,11 @@ See the [v1.1.2 release page](https://github.com/rex-working/genki-apk/releases/
 
 ## Installation
 
-1. Download the latest APK.
-2. Allow installation from unknown sources when prompted.
-3. Install Genki on your Android device.
-4. Sign in and start your fitness journey.
+1. Click the Download APK button.
+2. Download the APK to your Android device.
+3. Allow installation from unknown sources when prompted.
+4. Install Genki.
+5. Sign in and start your fitness journey.
 
 ## Repository
 
