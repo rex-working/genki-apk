@@ -1,6 +1,7 @@
+
 # Genki — Your Health, Connected.
 
-![Version](https://img.shields.io/badge/Version-v1.0.1-blue)
+![Version](https://img.shields.io/badge/Version-v1.1.2-blue)
 ![Platform](https://img.shields.io/badge/Platform-Android-green)
 ![Status](https://img.shields.io/badge/Status-Active-success)
 
@@ -16,10 +17,15 @@ Developed by **Hustler Iteration**.
 
 | Version | Status | Download |
 |---|---|---|
-| v1.0.1 | Latest Release | [Download](https://github.com/rex-working/genki-apk/releases/latest) |
-| v1.0.0 | Initial Release | [Download](https://github.com/rex-working/genki-apk/releases) |
+| v1.1.2 | Latest Release | [Download](https://github.com/rex-working/genki-apk/releases/tag/v1.1.2) |
+| v1.0.1 | Previous Release | [Download](https://github.com/rex-working/genki-apk/releases/tag/v1.0.1) |
+| v1.0.0 | Initial Release | [Download](https://github.com/rex-working/genki-apk/releases/tag/v1.0.0) |
 
 ## Release Notes
+
+### v1.1.2 — Latest Release
+
+See the [v1.1.2 release page](https://github.com/rex-working/genki-apk/releases/tag/v1.1.2) for the latest updates and changes.
 
 ### v1.0.1 — AI Integration Update
 
